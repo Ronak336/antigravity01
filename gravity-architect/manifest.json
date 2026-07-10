@@ -1,0 +1,17 @@
+{
+  "name": "Gravity Architect",
+  "short_name": "GravityArc",
+  "description": "Place planets to bend a spacecraft's path using real Newtonian gravity. A unique physics puzzle game.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#000008",
+  "theme_color": "#060620",
+  "categories": ["games", "puzzle"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "screenshots": [],
+  "lang": "en"
+}
